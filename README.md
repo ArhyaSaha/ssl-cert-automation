@@ -41,20 +41,20 @@ At a company managing **1,000+ certificates** across internal applications:
 ## Screenshots
 
 ### Get Certificates in Machine
-![Get Certificate](assets/GetCerts.png)
+![Get Certificate](assets/GetCerts.PNG)
 
 ### Renewal Script Output
-![Renewal Output 1](assets/renew-cert-bulk.png)
-![Renewal Output](assets/renew-cert-bulk2.png)
+![Renewal Output 1](assets/renew-cert-bulk.PNG)
+![Renewal Output](assets/renew-cert-bulk2.PNG)
 
 ### Task Scheduler — Daily Automation
-![Task Scheduler](assets/task-scheduler.png)
+![Task Scheduler](assets/task-scheduler.PNG)
 
 ### IIS HTTPS Binding
-![IIS Binding](assets/demosite-bindings.png)
+![IIS Binding](assets/demosite-bindings.PNG)
 
 ### Venafi TLS Protect Cloud Dashboard
-![Venafi Dashboard](assets/venafi-cloud-dashboard.png)
+![Venafi Dashboard](assets/venafi-cloud-dashboard.PNG)
 
 ## Usage
 
